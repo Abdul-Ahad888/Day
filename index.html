@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day</title>
+    <link rel="stylesheet" href="./node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="./WOW-master/css/libs/animate.css">
+    <style>
+        .sec-1 {
+            background-image: url(https://bootstrapmade.com/demo/templates/Day/assets/img/hero-bg.jpg);
+            background-size: cover;
+            background-repeat: no-repeat;
+            height: 84vh;
+            background-attachment: fixed;
+        }
+
+        .sec-1 button {
+            transition: all 1.1s ease;
+        }
+
+        .sec-1 button:hover {
+            background-color: red !important;
+            border: 2px solid red !important;
+            box-shadow: 4px 4px 25px black;
+        }
+
+        .card-cus-box {
+            transition: all 0.6s ease;
+        }
+
+        .card-cus-box:hover {
+            background-color: red !important;
+            border: 1px solid red !important;
+            transform: translateY(-20px);
+
+        }
+
+        .card-cus-box:hover h1,
+        .card-cus-box:hover h3,
+        .card-cus-box:hover p {
+            color: white !important;
+        }
+
+        .image-cus-grayscale {
+            filter: grayscale(100%);
+            transition: 0.4s all ease;
+        }
+
+        .image-cus-grayscale:hover {
+            filter: grayscale(0%);
+            transform: scale(1.4);
+        }
+
+        .service-cus-box {
+            transition: 0.6s all ease;
+        }
+
+        .service-cus-box:hover {
+            background-color: red !important;
+            color: white !important;
+        }
+
+        .service-cus-box:hover i {
+            background-color: white !important;
+            color: red !important;
+            box-shadow: -10px -10px rgba(255, 255, 255, 0.4);
+        }
+
+        .sec-6 {
+            background: linear-gradient(rgba(2, 2, 2, 0.5),
+                    rgba(0, 0, 0, 0.5)),
+                url(https://bootstrapmade.com/demo/templates/Day/assets/img/cta-bg.jpg) fixed center center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+        .cta-cus button {
+            transition: 0.6s all ease;
+        }
+
+        .cta-cus button:hover {
+            background-color: red !important;
+            border: 2px solid red !important;
+        }
+
+        .navbar-link:hover {
+            color: red !important;
+        }
+
+        .active {
+            color: red !important;
+        }
+
+        .btn-cus-pricing {
+            transition: all 0.8s ease;
+        }
+
+        .btn-cus-pricing:hover {
+            background-color: white !important;
+            color: red !important;
+        }
+
+        .icon-cus-team:hover {
+            color: red !important;
+        }
+
+        .icon-cus-footer-sec-11 {
+            transition: all 0.8s ease;
+        }
+
+        .icon-cus-footer-sec-11:hover {
+            background-color: red !important;
+            color: black !important;
+        }
+
+        .sec-11 {
+            background: #000;
+        }
+
+        .links-cus-footer-sec-11:hover {
+            color: red !important;
+        }
+
+        .nav-section-link.active {
+            color: red !important;
+        }
+    </style>
+
+</head>
+
+
+<body>
+    <header class="bg-black p-2" id="home">
+        <div class="container">
+            <div class="d-inline-block">
+                <span class="bi bi-envelope-fill p-2" style="color:red;"></span><a href="#"
+                    class="text-decoration-none text-secondary">info@example.com</a>
+            </div>
+            <div class="d-inline-block">
+                <span class="bi bi-phone-fill p-2" style="color:red;"></span><a href="#"
+                    class="text-decoration-none text-secondary">+1 5589 55488 55</a>
+            </div>
+            <div class="d-md-inline-block d-none float-end">
+                <div class="">
+                    <i style="color: rgba(124, 124, 129);" class="bi bi-twitter ps-4"></i>
+                    <i style="color: rgba(124, 124, 129);" class="bi bi-instagram ps-4"></i>
+                    <i style="color: rgba(124, 124, 129);" class="bi bi-linkedin ps-4"></i>
+                    <i style="color: rgba(124, 124, 129);" class="bi bi-facebook ps-4"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+    <nav class="navbar navbar-expand-lg w-100 sticky-top" style="background-color: #252525;">
+        <div class="container">
+            <a class="navbar-brand text-white fw-semibold fs-1" href="#">DAY</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
+                aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNavDropdown">
+                <ul class="navbar-nav ms-auto text-white">
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-white ps-4" data-section="home" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-white ps-4" data-section="about" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-white ps-4" data-section="service" href="#service">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-white ps-4" data-section="portfolio" href="#portfolio">Portfolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-white ps-4" data-section="pricing" href="#pricing">Pricing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-white ps-4" data-section="team" href="#team">Team</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link navbar-link dropdown-toggle text-white ps-4" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link navbar-link text-white ps-4" data-section="contact" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="sec-1 d-flex align-items-center">
+        <div class="container">
+            <div class="wow bounceIn">
+                <h1 class="text-white fw-bold">WELCOME TO DAY</h1>
+                <h5 class="text-white pb-4 pt-2 fs-4">We are team of talented designers making websites with Bootstrap</h5>
+                <button class="text-white border border-2 border-white bg-transparent py-2 px-4">GET STARTED</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-2 wow fadeInUp" id="about">
+        <div class="container">
+            <div class="row py-5">
+                <div class="col-12 col-md-6">
+                    <div class="p-1">
+                        <h3>Voluptatem dignissimos provident quasi corporis voluptates sit assumenda.</h2>
+                            <p style="font-style: italic;">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                                do eiusmod tempor incididunt
+                                ut labore et dolore magna aliqua.</p>
+                            <div>
+                                <i class="bi bi-check-circle text-danger fs-4"></i>
+                                <span class="ms-2">Ullamco laboris nisi ut aliquip ex ea commodo consequat.</span>
+                            </div>
+                            <div>
+                                <i class="bi bi-check-circle text-danger fs-4"></i>
+                                <span class="ms-2">Duis aute irure dolor in reprehenderit in voluptate velit.</span>
+                            </div>
+                            <div>
+                                <i class="bi bi-check-circle text-danger fs-4"></i>
+                                <span class="ms-2"> Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                                    irure dolor in reprehenderit in voluptate trideta storacalaperda mastiro dolore eu
+                                    fugiat nulla pariatur.</span>
+                            </div>
+                            <p class="py-4 fw-normal">Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute
+                                irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla
+                                pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia
+                                deserunt mollit anim id est laborum</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="p-1">
+                        <img class="img-fluid" src="https://bootstrapmade.com/demo/templates/Day/assets/img/about.jpg"
+                            alt="">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-3">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-4 pt-3">
+                    <div class="px-1 border border-1 border-secondary card-cus-box wow rotateInUpLeft" style="height: 250px;">
+                        <div class="p-4">
+                            <h1 class="text-danger">01</h1>
+                            <h3>Lorem Ipsum</h3>
+                            <p class="py-3 text-secondary">Ulamco laboris nisi ut aliquip ex ea commodo consequat. Et
+                                consectetur ducimus vero placeat</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 pt-3">
+                    <div class="px-1 border border-1 border-secondary card-cus-box wow rotateIn" style="height: 250px;">
+                        <div class="p-4">
+                            <h1 class="text-danger">02</h1>
+                            <h3>Repellat Nihil</h3>
+                            <p class="py-3 text-secondary">Dolorem est fugiat occaecati voluptate velit esse.
+                                Dicta veritatis dolor quod et vel dire leno para dest</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 pt-3">
+                    <div class="px-1 border border-1 border-secondary card-cus-box wow rotateInUpRight
+                    " style="height: 250px;">
+                        <div class="p-4">
+                            <h1 class="text-danger">03</h1>
+                            <h3>Ad ad velit qui</h3>
+                            <p class="py-3 text-secondary">Molestiae officiis omnis illo asperiores. Aut
+                                doloribus vitae sunt debitis quo vel nam quis</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+    <section class="sec-4">
+        <div class="container">
+            <div class="row mt-5">
+                <div class="col-12 col-md-2">
+                    <div class="p-5">
+                        <img class="img-fluid image-cus-grayscale"
+                            src="https://bootstrapmade.com/demo/templates/Day/assets/img/clients/client-1.png" alt="">
+                    </div>
+                </div>
+                <div class="col-12 col-md-2">
+                    <div class="p-5">
+                        <img class="img-fluid image-cus-grayscale"
+                            src="https://bootstrapmade.com/demo/templates/Day/assets/img/clients/client-2.png" alt="">
+                    </div>
+                </div>
+                <div class="col-12 col-md-2">
+                    <div class="p-5">
+                        <img class="img-fluid image-cus-grayscale"
+                            src="https://bootstrapmade.com/demo/templates/Day/assets/img/clients/client-3.png" alt="">
+                    </div>
+                </div>
+                <div class="col-12 col-md-2">
+                    <div class="p-5">
+                        <img class="img-fluid image-cus-grayscale"
+                            src="https://bootstrapmade.com/demo/templates/Day/assets/img/clients/client-4.png" alt="">
+                    </div>
+                </div>
+                <div class="col-12 col-md-2">
+                    <div class="p-5">
+                        <img class="img-fluid image-cus-grayscale"
+                            src="https://bootstrapmade.com/demo/templates/Day/assets/img/clients/client-5.png" alt="">
+                    </div>
+                </div>
+                <div class="col-12 col-md-2">
+                    <div class="p-5">
+                        <img class="img-fluid image-cus-grayscale"
+                            src="https://bootstrapmade.com/demo/templates/Day/assets/img/clients/client-6.png" alt="">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-5 wow slideInDown" id="service">
+        <div class="container">
+            <div class="row py-5 my-5">
+                <div class="text-center">
+                    <h1 class="text-black fw-bold">SERVICES</h1>
+                    <h6>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</h6>
+                </div>
+                <div class="col-12 col-md-4 mt-5 py-5">
+                    <div class="p-5 text-center service-cus-box">
+                        <i class="bi bi-eye text-white"
+                            style="padding: 8px 18px 15px 18px; background-color: red; font-size: 30px;"></i>
+                        <h3 class="mt-5 mb-3">Lorem ipsum</h3>
+                        <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mt-5 py-5">
+                    <div class="p-5 text-center service-cus-box">
+                        <i class="bi bi-file-earmark-fill text-white"
+                            style="padding: 8px 18px 15px 18px; background-color: red; font-size: 30px;"></i>
+                        <h3 class="mt-5 mb-3">Lorem ipsum</h3>
+                        <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mt-5 py-5">
+                    <div class="p-5 text-center service-cus-box">
+                        <i class="bi bi-speedometer2 text-white"
+                            style="padding: 8px 18px 15px 18px; background-color: red; font-size: 30px;"></i>
+                        <h3 class="mt-5 mb-3">Lorem ipsum</h3>
+                        <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mt-5 py-5">
+                    <div class="p-5 text-center service-cus-box">
+                        <i class="bi bi-globe text-white"
+                            style="padding: 8px 18px 15px 18px; background-color: red; font-size: 30px;"></i>
+                        <h3 class="mt-5 mb-3">Lorem ipsum</h3>
+                        <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mt-5 py-5">
+                    <div class="p-5 text-center service-cus-box">
+                        <i class="bi bi-camera-reels text-white"
+                            style="padding: 8px 18px 15px 18px; background-color: red; font-size: 30px;"></i>
+                        <h3 class="mt-5 mb-3">Lorem ipsum</h3>
+                        <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4 mt-5 py-5">
+                    <div class="p-5 text-center service-cus-box">
+                        <i class="bi bi-door-open-fill text-white"
+                            style="padding: 8px 18px 15px 18px; background-color: red; font-size: 30px;"></i>
+                        <h3 class="mt-5 mb-3">Lorem ipsum</h3>
+                        <p>Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-6 p-5">
+        <div class="container text-center text-white cta-cus">
+            <h3 class="fw-semibold my-4">Call To Action</h3>
+            <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est
+                laborum.</p>
+            <button class="border border-2 border-white text-white py-2 px-5 bg-transparent my-3">CALL TO
+                ACTION</button>
+        </div>
+    </section>
+
+    <section class="sec-7 py-5 wow slideInDown" id="portfolio">
+        <div class="text-center">
+            <h2 class="fw-bold text-black mb-3 mt-5">PORTFOLIO</h2>
+            <p>Sit sint consectetur velit quisquam cupiditate impedit suscipit alias</p>
+            <nav class="justify-content-center d-flex">
+                <div class="nav nav-tabs" id="nav-tab" role="tablist">
+                    <button class="nav-link navtab-link active text-black nav-cus-active fw-semibold" id="nav-home-tab"
+                        data-bs-toggle="tab" data-bs-target="#nav-home" type="button" role="tab"
+                        aria-controls="nav-home" aria-selected="true">ALL</button>
+                    <button class="nav-link navtab-link text-black fw-semibold" id="nav-profile-tab"
+                        data-bs-toggle="tab" data-bs-target="#nav-profile" type="button" role="tab"
+                        aria-controls="nav-profile" aria-selected="false">APP</button>
+                    <button class="nav-link navtab-link text-black fw-semibold" id="nav-contact-tab"
+                        data-bs-toggle="tab" data-bs-target="#nav-contact" type="button" role="tab"
+                        aria-controls="nav-contact" aria-selected="false">CARD</button>
+                    <button class="nav-link navtab-link text-black fw-semibold" id="nav-web-tab" data-bs-toggle="tab"
+                        data-bs-target="#nav-web" type="button" role="tab" aria-controls="nav-web"
+                        aria-selected="false">WEB</button>
+                </div>
+            </nav>
+            <div class="tab-content" id="nav-tabContent">
+                <div class="tab-pane fade show active" id="nav-home" role="tabpanel" aria-labelledby="nav-home-tab"
+                    tabindex="0">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-1.jpg"
+                                        alt="">
+                                </div>
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-6.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-2.jpg"
+                                        alt="">
+                                </div>
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-5.jpg"
+                                        alt="">
+                                </div>
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-9.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-3.jpg"
+                                        alt="">
+                                </div>
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-4.jpg"
+                                        alt="">
+                                </div>
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-7.jpg"
+                                        alt="">
+                                </div>
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-8.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="nav-profile" role="tabpanel" aria-labelledby="nav-profile-tab"
+                    tabindex="0">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-1.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-3.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-6.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="nav-contact" role="tabpanel" aria-labelledby="nav-contact-tab"
+                    tabindex="0">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-4.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-7.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-8.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="nav-web" role="tabpanel" aria-labelledby="nav-web-tab" tabindex="0">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-2.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-5.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <div class="p-3">
+                                    <img class="img-fluid"
+                                        src="https://bootstrapmade.com/demo/templates/Day/assets/img/portfolio/portfolio-9.jpg"
+                                        alt="">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-8 wow fadeInUpBig" id="pricing">
+        <div class="container">
+            <div class="row py-5">
+                <div class="text-center py-4">
+                    <h2 class="text-black fw-bold">PRICING</h2>
+                    <p>Sit sint consectetur velit quisquam cupiditate impedit suscipit alias</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="p-3 text-center">
+                        <h5 class="mb-3">FREE</h5>
+                        <h1 style="color: red;"><sup class="fs-4">$</sup>0<span
+                                class="text-secondary fs-5 fw-light">/month</span></h1>
+                        <p>Aida dere</p>
+                        <p> Nec feugiat nisl</p>
+                        <p> Nulla at volutpat dola</p>
+                        <p class="text-secondary text-decoration-line-through"> Pharetra massa</p>
+                        <p class="text-secondary text-decoration-line-through"> Massa ultricies mi</p>
+                        <button style="background-color: red;" class="mt-3 text-white px-5 py-2 border-0">Buy
+                            Now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="p-3 text-center text-white rounded rounded-3 py-5" style="background-color: red;">
+                        <h5>BUSINESS</h5>
+                        <h1><sup class="fs-4">$</sup>29<span class="text-secondary fs-5 fw-light">/month</span></h1>
+                        <p> Aida dere</p>
+                        <p> Nec feugiat nisl</p>
+                        <p> Nulla at volutpat dola</p>
+                        <p> Pharetra massa</p>
+                        <p class="text-secondary text-decoration-line-through"> Massa ultricies mi</p>
+                        <button style="background-color: rgb(255, 92, 92);"
+                            class="btn-cus-pricing mt-3 text-white px-5 py-2 border-0">Buy Now</button>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="p-3 text-center">
+                        <h5 class="mb-3">DEVELOPER</h5>
+                        <h1 style="color: red;"><sup class="fs-4">$</sup>49<span
+                                class="text-secondary fs-5 fw-light">/month</span></h1>
+                        <p>Aida dere</p>
+                        <p> Nec feugiat nisl</p>
+                        <p> Nulla at volutpat dola</p>
+                        <p> Pharetra massa</p>
+                        <p> Massa ultricies mi</p>
+                        <button style="background-color: red;" class="mt-3 text-white px-5 py-2 border-0">Buy
+                            Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-9 wow fadeInUpBig" id="team">
+        <div class="container">
+            <div class="row">
+                <div class="pt-5 pb-2 text-center">
+                    <h2 class="text-black fw-bold">TEAM</h2>
+                    <p>Sit sint consectetur velit quisquam cupiditate impedit suscipit alias</p>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="p-5 text-center">
+                        <img class="img-fluid rounded-circle mb-4" style="width: 250px;"
+                            src="https://bootstrapmade.com/demo/templates/Day/assets/img/team/team-1.jpg" alt="">
+                        <h5>Walter White</h5>
+                        <h6 class="mb-3 fw-light">Chief Executive Officer</h6>
+                        <p class="text-secondary">Magni qui quod omnis unde et eos fuga et exercitationem. Odio
+                            veritatis perspiciatis quaerat qui aut aut aut</p>
+                        <div>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-twitter"></i>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-facebook"></i>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-instagram"></i>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-linkedin"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="p-5 text-center">
+                        <img class="img-fluid rounded-circle mb-4" style="width: 250px;"
+                            src="https://bootstrapmade.com/demo/templates/Day/assets/img/team/team-2.jpg" alt="">
+                        <h5>Sara Jinhson</h5>
+                        <h6 class="mb-3 fw-light">Product Manager</h6>
+                        <p class="text-secondary">Magni qui quod omnis unde et eos fuga et exercitationem. Odio
+                            veritatis perspiciatis quaerat qui aut aut aut</p>
+                        <div>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-twitter"></i>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-facebook"></i>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-instagram"></i>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-linkedin"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="p-5 text-center">
+                        <img class="img-fluid rounded-circle mb-4" style="width: 250px;"
+                            src="https://bootstrapmade.com/demo/templates/Day/assets/img/team/team-3.jpg" alt="">
+                        <h5>William Anderson</h5>
+                        <h6 class="mb-3 fw-light">CTO</h6>
+                        <p class="text-secondary">Magni qui quod omnis unde et eos fuga et exercitationem. Odio
+                            veritatis perspiciatis quaerat qui aut aut aut</p>
+                        <div>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-twitter"></i>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-facebook"></i>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-instagram"></i>
+                            <i class="fs-5 ms-1 text-secondary icon-cus-team bi bi-linkedin"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-10 wow fadeInUpBig" id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="pt-5 pb-2 text-center">
+                    <h2 class="text-black fw-bold">Contact</h2>
+                    <p>Sit sint consectetur velit quisquam cupiditate impedit suscipit alias</p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <div class="p-4 text-center">
+                        <i class="text-danger fs-4 bi bi-geo-alt"></i>
+                        <h4 class="mt-4 text-secondary">Our Address</h4>
+                        <p>A108 Adam Street, New York, NY 535022</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="p-4 text-center">
+                        <i class="text-danger fs-4 bi bi-envelope"></i>
+                        <h4 class="mt-4 text-secondary">Our Address</h4>
+                        <p>A108 Adam Street, New York, NY 535022</p>
+                    </div>
+                </div>
+                <div class="col-12 col-md-3">
+                    <div class="p-4 text-center">
+                        <i class="text-danger fs-4 bi-telephone"></i>
+                        <h4 class="mt-4 text-secondary">Our Address</h4>
+                        <p>A108 Adam Street, New York, NY 535022</p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="p-4">
+                        <iframe frameborder="0"
+                            src="https://www.google.com/maps/embed/v1/place?q=nipa&key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8"
+                            width="100%" height="350px"></iframe>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                    <div class="row mt-5">
+                        <div class="col-12 col-md-6 d-inline-block">
+                            <div class="p-1">
+                                <input class="p-1 w-100" type="text" placeholder="Your Name">
+                            </div>
+                        </div>
+                        <div class="col-12 col-md-6 d-inline-block">
+                            <div class="p-1">
+                                <input class="p-1 w-100" type="text" placeholder="Your Email">
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="p-1">
+                                <input type="text" class="w-100 p-1" placeholder="Subject">
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="p-1">
+                                <textarea name="" id="" class="w-100 p-1" cols="30" rows="7"
+                                    placeholder="Message"></textarea>
+                            </div>
+                        </div>
+                        <div class="text-center">
+                            <button class="border-0 px-4 py-2 text-white" style="background-color: red;">Send
+                                Message</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="sec-11 p-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-md-4">
+                    <div class="py-5 px-2 text-center text-white"
+                        style="border-top: 4px solid red; background-color: #252525;">
+                        <h2 class="mb-4 fw-bold text-white">Day</h2>
+                        <p>A108 Adam Street <br> NY 535022, USA</p>
+                        <p class="mt-4"><span class="fw-bold">Phone:</span> +1 5589 55488 55 <br> <span
+                                class="fw-bold">Email:</span> info@example.com</p>
+                        <i style="background-color: black; padding: 2px 8px 8px 8px;"
+                            class="icon-cus-footer-sec-11 rounded-circle ms-2 fs-5 bi bi-twitter"></i>
+                        <i style="background-color: black; padding: 2px 8px 8px 8px;"
+                            class="icon-cus-footer-sec-11 rounded-circle ms-2 fs-5 bi bi-facebook"></i>
+                        <i style="background-color: black; padding: 2px 8px 8px 8px;"
+                            class="icon-cus-footer-sec-11 rounded-circle ms-2 fs-5 bi bi-instagram"></i>
+                        <i style="background-color: black; padding: 2px 8px 8px 8px;"
+                            class="icon-cus-footer-sec-11 rounded-circle ms-2 fs-5 bi bi-linkedin"></i>
+                    </div>
+                </div>
+                <div class="col-12 col-md-2">
+                    <div class="p-2">
+                        <h5 class="text-white">UseFull Links</h5>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> Home</a>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> About</a>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> Service</a>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> Terms Of Service</a>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> Privacy Policy</a>
+                    </div>
+
+                </div>
+                <div class="col-12 col-md-2">
+                    <div class="p-2">
+                        <h5 class="text-white">Our Services</h5>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> Web Design</a>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> Web Development</a>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> Product Management</a>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> Marketing</a>
+                        <a class="links-cus-footer-sec-11 d-block text-decoration-none text-white mt-3" href="#"> <span
+                                class="text-danger fw-bold">></span> Graphic Desgin</a>
+                    </div>
+
+                </div>
+                <div class="col-12 col-md-4">
+                    <div class="p-2 text-white">
+                        <h5>Our Newsletter</h5>
+                        <p class="my-3">Tamen quem nulla quae legam multos aute sint culpa legam noster magna</p>
+                        <input type="text" class="p-2 d-inline-block w-75">
+                        <button class="d-inline-block text-white py-2"
+                            style="border: 2px solid red; width: 23%; background-color: red;">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-5">
+                <span class="d-block" style="border: 1px solid rgba(128, 128, 128, 0.459);"></span>
+                <div class="pt-5 text-center">
+                    <h6 class="text-white">© Copyright Day. All Rights Reserved</h6>
+                    <p class="text-white">Designed by <span style="color: red;">Abdul Ahad</span></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var navTabs = document.querySelectorAll('.navtab-link');
+
+            navTabs.forEach(function (tab) {
+                tab.addEventListener('click', function () {
+                    navTabs.forEach(function (t) {
+                        t.classList.remove('active');
+                    });
+
+                    this.classList.add('active');
+                });
+            });
+        });
+    </script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var navTabs = document.querySelectorAll('.navbar-link');
+
+            navTabs.forEach(function (tab) {
+                tab.addEventListener('click', function () {
+                    navTabs.forEach(function (t) {
+                        t.classList.remove('active');
+                    });
+
+                    this.classList.add('active');
+                });
+            });
+        });
+    </script>
+
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        var navLinks = document.querySelectorAll('.navbar-link');
+
+        function updateActiveLink() {
+            var scrollPosition = window.scrollY;
+
+            // Find the first section with an ID that is in view
+            var foundActiveLink = false;
+            var sections = document.querySelectorAll('[id]');
+            
+            sections.forEach(function (section) {
+                if (section.offsetTop <= scrollPosition &&
+                    section.offsetTop + section.offsetHeight > scrollPosition) {
+                    var sectionId = section.getAttribute('id');
+                    navLinks.forEach(function (link) {
+                        if (link.getAttribute('data-section') === sectionId) {
+                            link.classList.add('active');
+                            foundActiveLink = true;
+                        } else {
+                            link.classList.remove('active');
+                        }
+                    });
+                }
+            });
+
+            // If no link is active, remove the 'active' class from all links
+            if (!foundActiveLink) {
+                navLinks.forEach(function (link) {
+                    link.classList.remove('active');
+                });
+            }
+        }
+
+        window.addEventListener('scroll', updateActiveLink);
+        updateActiveLink();  // Call the function once to set the initial state on page load
+    });
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script>
+new WOW().init();
+</script>
+
+</body>
+
+</html>
