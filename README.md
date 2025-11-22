@@ -3,7 +3,7 @@
 ## Overview  
 Day is a modern, responsive one‑page (or landing) website built using **Bootstrap**, **HTML5**, **CSS3**, and **JavaScript**. The site is divided into multiple sections (e.g. hero, features, about, services, contact) to mimic a real-world landing page layout.
 
-This project was created for portfolio/freelance purposes — to demonstrate clean UI design, responsive structure, and front-end development skills. It’s **not** intended for commercial redistribution.
+This project was created for portfolio purposes — to demonstrate clean UI design, responsive structure, and front-end development skills. It’s **not** intended for commercial redistribution.
 
 ## Key Features  
 - Fully responsive layout adapted for desktop, tablet, and mobile  
